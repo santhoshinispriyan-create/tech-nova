@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>TECH NOVA</ShortName>
+  <Description>Search products on TECH NOVA – The Future of Smart Gadgets</Description>
+  <Tags>tech gadgets smartphones laptops smartwatches</Tags>
+  <Url type="text/html" template="/products?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="/opensearch.xml"/>
+  <Image width="16" height="16" type="image/x-icon">/favicon.ico</Image>
+  <moz:SearchForm>/products</moz:SearchForm>
+</OpenSearchDescription>
